@@ -1,4 +1,3 @@
-# CooldownFuture
 Before creating a `Cooldown` using the builder approach, you have to understand what a future is: An action that happens in the future, and involves a *player* and *his cooldown*.
 
 The builder accepts and executes the appropriate ones when the following events occur:
