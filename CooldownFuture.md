@@ -4,14 +4,14 @@ The builder accepts and executes the appropriate ones when the following events 
 * A cooldown is over for a player.
 * A player tries to do something he shouldn't while on cooldown.
 
-## Factory
+# Factory
 Although the library supports offline players by woorking with `UUID`s, almost all futures require online players.\
 Example: You want to notify a player when his chat cooldown is over without running into *NullPointerException* in case he's offline at that point.
 
 Checking if the player is online is a boilerplate.\
 To counter this issue, the recommended way to create futures is through each platform's factory.
 
-## Examples
+# Examples
 ```java
 //Pro Tip: statically import everything from CooldownFutureFactory
 
