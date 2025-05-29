@@ -1,4 +1,4 @@
-In order to create a `Cooldown`, you first need to get your platform's factory.\
+In order to create a `Cooldown`, you first need to get your platform's factory.
 
 How to do this in Bukkit:
 ```java
