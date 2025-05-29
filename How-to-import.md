@@ -1,5 +1,3 @@
-The core of the library is platform independent, and can work on any game platform.
-
 Maven Dependency:
 ```xml
 <repository>
