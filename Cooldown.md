@@ -26,6 +26,7 @@ Cooldown<Player> chatCooldown = this.cooldownFactory.newBuilder()
 this.chatCooldown.put(player);
 
 //in the chat event handler
+//#test is more powerful than #isOn because it additionally runs the rejection logic
 if(!this.chatCooldown.test(player))
     event.setCancelled(true);
 ```
